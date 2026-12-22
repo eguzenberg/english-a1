@@ -1,0 +1,243 @@
+{
+  "Местоимения": {
+    "theory": [
+      "Местоимение заменяет имя или предмет.",
+      "Кто: I (я), you (ты, вы), he (он), she (она), it (оно, о предметах), we (мы), they (они).",
+      "Чей: my, your, his, her, its, our, their. Пример: my book (моя книга).",
+      "Кого, кому: me, you, him, her, it, us, them. Пример: Help me (помоги мне)."
+    ],
+    "practice": [
+      [
+        "I",
+        "я"
+      ],
+      [
+        "he",
+        "он"
+      ],
+      [
+        "she",
+        "она"
+      ],
+      [
+        "we",
+        "мы"
+      ],
+      [
+        "they",
+        "они"
+      ],
+      [
+        "This is his car",
+        "Это его машина"
+      ],
+      [
+        "Our house is big",
+        "Наш дом большой"
+      ],
+      [
+        "Call me tomorrow",
+        "Позвони мне завтра"
+      ]
+    ]
+  },
+  "Глагол to be": {
+    "theory": [
+      "to be значит «быть». В настоящем времени: I am, he / she / it is, we / you / they are.",
+      "По-русски «есть» обычно не говорят, а по-английски глагол нужен: I am tired (я устал).",
+      "Отрицание: She is not at home. Вопрос: Are you ready?"
+    ],
+    "practice": [
+      [
+        "I am at home",
+        "Я дома"
+      ],
+      [
+        "He is a doctor",
+        "Он врач"
+      ],
+      [
+        "We are friends",
+        "Мы друзья"
+      ],
+      [
+        "She is not here",
+        "Её здесь нет"
+      ],
+      [
+        "Are you ready?",
+        "Ты готов?"
+      ],
+      [
+        "They are in the garden",
+        "Они в саду"
+      ]
+    ]
+  },
+  "Глаголы и have got": {
+    "theory": [
+      "Глагол называет действие: go (идти), see (видеть), make (делать).",
+      "have got значит «у меня есть»: I have got, he / she has got.",
+      "can значит «могу, умею»: I can swim. После can нет to и окончания -s."
+    ],
+    "practice": [
+      [
+        "I have got a dog",
+        "У меня есть собака"
+      ],
+      [
+        "She has got two children",
+        "У неё двое детей"
+      ],
+      [
+        "I can swim",
+        "Я умею плавать"
+      ],
+      [
+        "He can cook",
+        "Он умеет готовить"
+      ],
+      [
+        "Can you see it?",
+        "Ты это видишь?"
+      ],
+      [
+        "I cannot come",
+        "Я не могу прийти"
+      ]
+    ]
+  },
+  "Present Simple": {
+    "theory": [
+      "Обычные, повторяющиеся действия: every day (каждый день), often (часто).",
+      "I work, you work. Но he / she / it получает -s: he works.",
+      "Вопрос и отрицание с do / does: Do you work? He does not work."
+    ],
+    "practice": [
+      [
+        "I drink coffee every morning",
+        "Я пью кофе каждое утро"
+      ],
+      [
+        "She works in a bank",
+        "Она работает в банке"
+      ],
+      [
+        "Do you speak English?",
+        "Вы говорите по-английски?"
+      ],
+      [
+        "He does not eat meat",
+        "Он не ест мясо"
+      ],
+      [
+        "We often play football",
+        "Мы часто играем в футбол"
+      ],
+      [
+        "Where do they live?",
+        "Где они живут?"
+      ]
+    ]
+  },
+  "Present Continuous": {
+    "theory": [
+      "Действие происходит прямо сейчас (now).",
+      "am / is / are + глагол с -ing: I am reading.",
+      "Вопрос: Are you sleeping? Отрицание: He is not working."
+    ],
+    "practice": [
+      [
+        "I am reading now",
+        "Я сейчас читаю"
+      ],
+      [
+        "She is cooking dinner",
+        "Она готовит ужин"
+      ],
+      [
+        "The children are sleeping",
+        "Дети спят"
+      ],
+      [
+        "What are you doing?",
+        "Что ты делаешь?"
+      ],
+      [
+        "It is raining",
+        "Идёт дождь"
+      ],
+      [
+        "He is not listening",
+        "Он не слушает"
+      ]
+    ]
+  },
+  "Past Simple": {
+    "theory": [
+      "Действие в прошлом: yesterday (вчера), last week (на прошлой неделе).",
+      "Правильные глаголы получают -ed: work, worked. Неправильные надо запомнить: go, went; see, saw.",
+      "Вопрос и отрицание с did, глагол без -ed: Did you go? I did not go.",
+      "to be в прошлом: was (I, he, she, it), were (we, you, they)."
+    ],
+    "practice": [
+      [
+        "I worked yesterday",
+        "Я вчера работал"
+      ],
+      [
+        "We went to the park",
+        "Мы ходили в парк"
+      ],
+      [
+        "I saw a film",
+        "Я посмотрел фильм"
+      ],
+      [
+        "Did you sleep well?",
+        "Ты хорошо спал?"
+      ],
+      [
+        "I did not know",
+        "Я не знал"
+      ],
+      [
+        "It was very cold",
+        "Было очень холодно"
+      ]
+    ]
+  },
+  "Будущее: will": {
+    "theory": [
+      "Будущее: will + глагол, одинаково для всех: I will, she will.",
+      "Отрицание: will not (коротко won’t). Вопрос: Will you come?",
+      "О планах говорят также be going to: I am going to cook."
+    ],
+    "practice": [
+      [
+        "I will call you",
+        "Я тебе позвоню"
+      ],
+      [
+        "She will be here soon",
+        "Она скоро будет здесь"
+      ],
+      [
+        "Will you help me?",
+        "Ты мне поможешь?"
+      ],
+      [
+        "I will not forget",
+        "Я не забуду"
+      ],
+      [
+        "We are going to travel",
+        "Мы собираемся путешествовать"
+      ],
+      [
+        "It will be warm tomorrow",
+        "Завтра будет тепло"
+      ]
+    ]
+  }
+}

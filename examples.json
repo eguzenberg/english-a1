@@ -1,0 +1,478 @@
+{
+ "hello": [
+  "Hello, Tom!",
+  "Привет, Том!"
+ ],
+ "goodbye": [
+  "Goodbye, see you soon.",
+  "До свидания, до скорого."
+ ],
+ "thank you": [
+  "Thank you for your help.",
+  "Спасибо за помощь."
+ ],
+ "please": [
+  "Sit down, please.",
+  "Садитесь, пожалуйста."
+ ],
+ "sorry": [
+  "Sorry, I am late.",
+  "Извините, я опоздал."
+ ],
+ "mother": [
+  "My mother is a teacher.",
+  "Моя мама учительница."
+ ],
+ "father": [
+  "My father likes fishing.",
+  "Мой папа любит рыбалку."
+ ],
+ "sister": [
+  "My sister lives in Berlin.",
+  "Моя сестра живёт в Берлине."
+ ],
+ "brother": [
+  "His brother is ten.",
+  "Его брату десять лет."
+ ],
+ "wife": [
+  "His wife is very kind.",
+  "Его жена очень добрая."
+ ],
+ "husband": [
+  "Her husband cooks well.",
+  "Её муж хорошо готовит."
+ ],
+ "bread": [
+  "I buy fresh bread.",
+  "Я покупаю свежий хлеб."
+ ],
+ "water": [
+  "The water is cold.",
+  "Вода холодная."
+ ],
+ "milk": [
+  "Do you want some milk?",
+  "Хочешь молока?"
+ ],
+ "apple": [
+  "This apple is sweet.",
+  "Это яблоко сладкое."
+ ],
+ "cheese": [
+  "I like cheese.",
+  "Я люблю сыр."
+ ],
+ "meat": [
+  "She does not eat meat.",
+  "Она не ест мясо."
+ ],
+ "one": [
+  "I have one brother.",
+  "У меня один брат."
+ ],
+ "five": [
+  "The shop opens at five.",
+  "Магазин открывается в пять."
+ ],
+ "twelve": [
+  "The boy is twelve.",
+  "Мальчику двенадцать лет."
+ ],
+ "twenty": [
+  "It costs twenty euros.",
+  "Это стоит двадцать евро."
+ ],
+ "today": [
+  "I am at home today.",
+  "Сегодня я дома."
+ ],
+ "tomorrow": [
+  "See you tomorrow.",
+  "Увидимся завтра."
+ ],
+ "house": [
+  "They have a big house.",
+  "У них большой дом."
+ ],
+ "kitchen": [
+  "Mum is in the kitchen.",
+  "Мама на кухне."
+ ],
+ "window": [
+  "Open the window, please.",
+  "Откройте окно, пожалуйста."
+ ],
+ "door": [
+  "Close the door.",
+  "Закрой дверь."
+ ],
+ "table": [
+  "The cup is on the table.",
+  "Чашка на столе."
+ ],
+ "chair": [
+  "Take a chair.",
+  "Возьмите стул."
+ ],
+ "work": [
+  "I go to work by car.",
+  "Я езжу на работу на машине."
+ ],
+ "office": [
+  "Our office is small.",
+  "Наш офис маленький."
+ ],
+ "computer": [
+  "My computer is new.",
+  "Мой компьютер новый."
+ ],
+ "meeting": [
+  "The meeting is at ten.",
+  "Встреча в десять."
+ ],
+ "colleague": [
+  "This is my colleague.",
+  "Это мой коллега."
+ ],
+ "doctor": [
+  "You should see a doctor.",
+  "Вам стоит сходить к врачу."
+ ],
+ "red": [
+  "I have a red bag.",
+  "У меня красная сумка."
+ ],
+ "blue": [
+  "She has blue eyes.",
+  "У неё голубые глаза."
+ ],
+ "green": [
+  "The grass is green.",
+  "Трава зелёная."
+ ],
+ "yellow": [
+  "The banana is yellow.",
+  "Банан жёлтый."
+ ],
+ "black": [
+  "He wears black shoes.",
+  "Он носит чёрные туфли."
+ ],
+ "white": [
+  "The snow is white.",
+  "Снег белый."
+ ],
+ "shirt": [
+  "This shirt is clean.",
+  "Эта рубашка чистая."
+ ],
+ "dress": [
+  "What a nice dress!",
+  "Какое красивое платье!"
+ ],
+ "shoes": [
+  "Where are my shoes?",
+  "Где мои туфли?"
+ ],
+ "jacket": [
+  "Put on your jacket.",
+  "Надень куртку."
+ ],
+ "hat": [
+  "I like your hat.",
+  "Мне нравится твоя шляпа."
+ ],
+ "socks": [
+  "I need warm socks.",
+  "Мне нужны тёплые носки."
+ ],
+ "street": [
+  "I live in this street.",
+  "Я живу на этой улице."
+ ],
+ "bank": [
+  "The bank is closed.",
+  "Банк закрыт."
+ ],
+ "pharmacy": [
+  "Is there a pharmacy here?",
+  "Здесь есть аптека?"
+ ],
+ "station": [
+  "The train is at the station.",
+  "Поезд на вокзале."
+ ],
+ "shop": [
+  "The shop is open.",
+  "Магазин открыт."
+ ],
+ "park": [
+  "We walk in the park.",
+  "Мы гуляем в парке."
+ ],
+ "bus": [
+  "The bus is late.",
+  "Автобус опаздывает."
+ ],
+ "train": [
+  "The train leaves at six.",
+  "Поезд отправляется в шесть."
+ ],
+ "car": [
+  "Our car is old.",
+  "Наша машина старая."
+ ],
+ "bicycle": [
+  "He rides a bicycle.",
+  "Он ездит на велосипеде."
+ ],
+ "plane": [
+  "The plane is very big.",
+  "Самолёт очень большой."
+ ],
+ "ticket": [
+  "I need a ticket.",
+  "Мне нужен билет."
+ ],
+ "money": [
+  "I have no money with me.",
+  "У меня нет с собой денег."
+ ],
+ "price": [
+  "The price is good.",
+  "Цена хорошая."
+ ],
+ "cheap": [
+  "This phone is cheap.",
+  "Этот телефон дешёвый."
+ ],
+ "expensive": [
+  "The hotel is expensive.",
+  "Отель дорогой."
+ ],
+ "bag": [
+  "My bag is heavy.",
+  "Моя сумка тяжёлая."
+ ],
+ "receipt": [
+  "Keep the receipt.",
+  "Сохраните чек."
+ ],
+ "coffee": [
+  "I drink coffee in the morning.",
+  "Я пью кофе утром."
+ ],
+ "tea": [
+  "Would you like some tea?",
+  "Хотите чаю?"
+ ],
+ "soup": [
+  "The soup is hot.",
+  "Суп горячий."
+ ],
+ "salad": [
+  "I will have a salad.",
+  "Я возьму салат."
+ ],
+ "menu": [
+  "Can I see the menu?",
+  "Можно посмотреть меню?"
+ ],
+ "bill": [
+  "Can we have the bill?",
+  "Можно нам счёт?"
+ ],
+ "Monday": [
+  "I start on Monday.",
+  "Я начинаю в понедельник."
+ ],
+ "Tuesday": [
+  "The shop is closed on Tuesday.",
+  "По вторникам магазин закрыт."
+ ],
+ "Wednesday": [
+  "We meet on Wednesday.",
+  "Мы встречаемся в среду."
+ ],
+ "Thursday": [
+  "I am free on Thursday.",
+  "Я свободен в четверг."
+ ],
+ "Friday": [
+  "Friday is my favourite day.",
+  "Пятница мой любимый день."
+ ],
+ "Saturday": [
+  "We go shopping on Saturday.",
+  "В субботу мы ходим за покупками."
+ ],
+ "Sunday": [
+  "I sleep late on Sunday.",
+  "В воскресенье я долго сплю."
+ ],
+ "sun": [
+  "The sun is shining.",
+  "Светит солнце."
+ ],
+ "rain": [
+  "I like the sound of rain.",
+  "Мне нравится шум дождя."
+ ],
+ "snow": [
+  "The children play in the snow.",
+  "Дети играют в снегу."
+ ],
+ "wind": [
+  "The wind is strong.",
+  "Ветер сильный."
+ ],
+ "cold": [
+  "My hands are cold.",
+  "У меня холодные руки."
+ ],
+ "warm": [
+  "This room is warm.",
+  "В этой комнате тепло."
+ ],
+ "head": [
+  "Put a hat on your head.",
+  "Надень шапку на голову."
+ ],
+ "hand": [
+  "Give me your hand.",
+  "Дай мне руку."
+ ],
+ "leg": [
+  "My leg hurts.",
+  "У меня болит нога."
+ ],
+ "eye": [
+  "Close one eye.",
+  "Закрой один глаз."
+ ],
+ "tooth": [
+  "I have a bad tooth.",
+  "У меня больной зуб."
+ ],
+ "back": [
+  "My back hurts.",
+  "У меня болит спина."
+ ],
+ "to read": [
+  "I want to read this book.",
+  "Я хочу прочитать эту книгу."
+ ],
+ "to write": [
+  "I need to write a letter.",
+  "Мне нужно написать письмо."
+ ],
+ "to sleep": [
+  "The baby wants to sleep.",
+  "Малыш хочет спать."
+ ],
+ "to eat": [
+  "We have nothing to eat.",
+  "Нам нечего есть."
+ ],
+ "to drink": [
+  "Do you want something to drink?",
+  "Хочешь чего-нибудь попить?"
+ ],
+ "to speak": [
+  "I want to speak English.",
+  "Я хочу говорить по-английски."
+ ],
+ "book": [
+  "This book is interesting.",
+  "Эта книга интересная."
+ ],
+ "music": [
+  "I listen to music.",
+  "Я слушаю музыку."
+ ],
+ "film": [
+  "The film starts at eight.",
+  "Фильм начинается в восемь."
+ ],
+ "football": [
+  "The boys play football.",
+  "Мальчики играют в футбол."
+ ],
+ "garden": [
+  "We have a small garden.",
+  "У нас маленький сад."
+ ],
+ "holiday": [
+  "I am on holiday.",
+  "Я в отпуске."
+ ],
+ "hotel": [
+  "The hotel is near the sea.",
+  "Отель рядом с морем."
+ ],
+ "room": [
+  "My room is number ten.",
+  "Мой номер десятый."
+ ],
+ "key": [
+  "I cannot find my key.",
+  "Не могу найти свой ключ."
+ ],
+ "passport": [
+  "Show your passport, please.",
+  "Покажите паспорт, пожалуйста."
+ ],
+ "airport": [
+  "We are at the airport.",
+  "Мы в аэропорту."
+ ],
+ "luggage": [
+  "Where is my luggage?",
+  "Где мой багаж?"
+ ],
+ "dog": [
+  "The dog is hungry.",
+  "Собака голодная."
+ ],
+ "cat": [
+  "The cat is sleeping.",
+  "Кошка спит."
+ ],
+ "bird": [
+  "A bird is in the tree.",
+  "Птица на дереве."
+ ],
+ "fish": [
+  "The fish swims fast.",
+  "Рыба быстро плавает."
+ ],
+ "horse": [
+  "The horse is very strong.",
+  "Лошадь очень сильная."
+ ],
+ "cow": [
+  "The cow gives milk.",
+  "Корова даёт молоко."
+ ],
+ "I": [
+  "I am from Russia.",
+  "Я из России."
+ ],
+ "he": [
+  "He is my friend.",
+  "Он мой друг."
+ ],
+ "she": [
+  "She works here.",
+  "Она работает здесь."
+ ],
+ "we": [
+  "We are ready.",
+  "Мы готовы."
+ ],
+ "they": [
+  "They live in Bonn.",
+  "Они живут в Бонне."
+ ]
+}

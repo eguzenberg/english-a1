@@ -1,0 +1,118 @@
+{
+  "Артикли": {
+    "theory": [
+      "В русском артиклей нет, а в английском они стоят перед существительными.",
+      "a / an — один из многих, упоминаем впервые: a dog, an apple. an ставится перед гласным звуком: an hour.",
+      "the — тот самый, уже понятно какой: Close the door. Также the sun.",
+      "Без артикля: имена, большинство городов и стран, еда и вещи вообще: I like milk."
+    ],
+    "practice": [
+      [
+        "I have a cat",
+        "У меня есть кот"
+      ],
+      [
+        "The cat is black",
+        "Этот кот чёрный"
+      ],
+      [
+        "She eats an apple",
+        "Она ест яблоко"
+      ],
+      [
+        "Close the door, please",
+        "Закрой дверь, пожалуйста"
+      ],
+      [
+        "The sun is hot",
+        "Солнце горячее"
+      ],
+      [
+        "I like milk",
+        "Я люблю молоко"
+      ],
+      [
+        "He is an engineer",
+        "Он инженер"
+      ],
+      [
+        "We live in London",
+        "Мы живём в Лондоне"
+      ]
+    ]
+  },
+  "Предлоги места": {
+    "theory": [
+      "in — внутри: in the box. on — на поверхности: on the table. at — в точке: at the station.",
+      "under — под, behind — за, next to — рядом, between — между, in front of — перед.",
+      "Запомните: at home (дома), at work (на работе), in bed (в постели)."
+    ],
+    "practice": [
+      [
+        "The keys are in the bag",
+        "Ключи в сумке"
+      ],
+      [
+        "The book is on the chair",
+        "Книга на стуле"
+      ],
+      [
+        "I am at work",
+        "Я на работе"
+      ],
+      [
+        "The dog is behind the house",
+        "Собака за домом"
+      ],
+      [
+        "The shop is next to the bank",
+        "Магазин рядом с банком"
+      ],
+      [
+        "The car is in front of the door",
+        "Машина перед дверью"
+      ]
+    ]
+  },
+  "Предлоги времени и движения": {
+    "theory": [
+      "at — время: at five. on — дни и даты: on Monday. in — месяцы, годы, части дня: in May, in the morning.",
+      "to — куда: go to school. from — откуда: from Germany. with — с кем. for — для кого.",
+      "Исключения: at night (ночью), go home (идти домой, без to)."
+    ],
+    "practice": [
+      [
+        "The lesson starts at nine",
+        "Урок начинается в девять"
+      ],
+      [
+        "I work on Friday",
+        "Я работаю в пятницу"
+      ],
+      [
+        "My birthday is in May",
+        "Мой день рождения в мае"
+      ],
+      [
+        "We are going to school",
+        "Мы идём в школу"
+      ],
+      [
+        "I am from Germany",
+        "Я из Германии"
+      ],
+      [
+        "This is for you",
+        "Это для тебя"
+      ],
+      [
+        "Come with me",
+        "Пойдём со мной"
+      ],
+      [
+        "I want to go home",
+        "Я хочу домой"
+      ]
+    ]
+  }
+}
