@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Тест микрофона 3</title>
+<style>
+:root{color-scheme:light dark}
+body{font:18px/1.45 -apple-system,system-ui,sans-serif;max-width:480px;margin:auto;padding:calc(20px + env(safe-area-inset-top)) 16px}
+button{font:inherit;display:block;width:100%;padding:16px;margin:12px 0;border-radius:12px;border:0;background:#c8102e;color:#fff;font-weight:700}
+.q{font-size:28px;font-weight:700}
+pre{white-space:pre-wrap;font-size:14px;opacity:.8}
+</style>
+</head>
+<body>
+<p>Тест 3. Скажите фразу:</p>
+<p class="q" id="q">How are you?</p>
+<button id="go">🎤 Говорить</button>
+<button id="stop">⏹ Стоп</button>
+<button id="next">Другая фраза</button>
+<p id="res" aria-live="polite"></p>
+<pre id="log"></pre>
+<script>
+const $=id=>document.getElementById(id);
+const phrases=['How are you?','My name is Anna','I like green tea','Where is the station?','Brush your teeth','water'];
+let n=0,rec,busy=false;
+const log=t=>$('log').textContent+=t+'\n';
+const norm=s=>s.toLowerCase().replace(/[’']/g,'').replace(/[.,!?]/g,'').trim();
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+log('Запуск со значка: '+(navigator.standalone||matchMedia('(display-mode: standalone)').matches?'да':'нет'));
+log(navigator.userAgent);
+log('Распознавание: '+(SR?'есть':'нет'));
+$('next').onclick=()=>{n=(n+1)%phrases.length;$('q').textContent=phrases[n];$('res').textContent=''};
+const session=t=>{try{if(navigator.audioSession){navigator.audioSession.type=t;log('аудиосессия: '+t)}}catch(e){log('аудиосессия: '+e.message)}};
+function release(r){
+  if(rec!==r)return;
+  rec=null;
+  try{r.abort()}catch(e){}
+  session('auto');
+  $('go').disabled=true;$('go').textContent='Пауза…';
+  setTimeout(()=>{busy=false;$('go').disabled=false;$('go').textContent='🎤 Говорить'},1500);
+}
+function listen(retry){
+  const r=rec=new SR();
+  r.lang='en-GB';r.interimResults=true;r.maxAlternatives=3;
+  const target=phrases[n];
+  let got=false,error='';
+  busy=true;
+  $('res').textContent='Слушаю…';
+  r.onstart=()=>log('старт'+(retry?' (повтор)':''));
+  for(const ev of ['audiostart','speechstart','speechend','audioend','nomatch'])r['on'+ev]=()=>log(ev);
+  r.onresult=e=>{
+    got=true;
+    const last=e.results[e.results.length-1];
+    const alts=[...last].map(a=>a.transcript);
+    log('услышано: '+alts[0]+(last.isFinal?' (итог)':''));
+    $('res').textContent=(alts.some(a=>norm(a)===norm(target))?'✓ Верно. ':'… ')+'Услышано: '+alts[0];
+    if(last.isFinal)r.stop();
+  };
+  r.onerror=e=>{error=e.error;log('ошибка: '+error)};
+  r.onend=()=>{
+    log('конец');
+    if(rec!==r)return;
+    if(!got&&error==='audio-capture'&&!retry){
+      rec=null;
+      $('res').textContent='Повторяю, подождите и говорите…';
+      setTimeout(()=>listen(true),800);
+      return;
+    }
+    if(!got)$('res').textContent=error?'Ошибка: '+error:'Ничего не распознано.';
+    release(r);
+  };
+  session('play-and-record');
+  try{r.start()}catch(e){$('res').textContent='Ошибка запуска: '+e.message;release(r)}
+}
+$('stop').onclick=()=>{log('нажат стоп');if(rec)rec.stop()};
+$('go').onclick=()=>{
+  if(!SR){$('res').textContent='Этот браузер не поддерживает распознавание.';return}
+  if(busy){log('ещё занят');return}
+  listen(false);
+};
+</script>
+</body>
+</html>
